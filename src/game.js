@@ -863,7 +863,8 @@ async function runAutoplay(game) {
   console.log("AUTOPLAY: done", JSON.stringify(result));
 }
 
-new Phaser.Game({
+// Exposed for debugging and the keyboard test (tools/keytest.mjs).
+window.portalRun = new Phaser.Game({
   type: Phaser.AUTO,
   parent: "game",
   width: W,
