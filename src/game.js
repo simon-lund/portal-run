@@ -630,7 +630,8 @@ class PlayScene extends Phaser.Scene {
     const par = tokens.length - (replay(new Rules(this.level.map), tokens).state.riddle ? 1 : 0);
     const ep = Db.episode(this.level.episode_id);
     const last = this.index === Db.levels.length - 1;
-    this.time.delayedCall(450, () => {
+    this.completeTimer = this.time.delayedCall(450, () => {
+      if (this.mode !== "complete") return; // undone before the box appeared
       this.completeBox = this.add.container(0, 0).setDepth(200);
       const bg = this.add.rectangle(W / 2, H / 2, 480, 220, 0x07090c, 0.92).setStrokeStyle(3, this.palette.accent);
       this.completeBox.add([
@@ -647,6 +648,7 @@ class PlayScene extends Phaser.Scene {
   }
 
   hideComplete() {
+    this.completeTimer?.remove();
     this.completeBox?.destroy();
     this.completeBox = null;
     this.mode = "playing";
