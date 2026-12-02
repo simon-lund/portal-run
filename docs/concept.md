@@ -42,11 +42,12 @@ Entities: `R` Rick, `M` Morty, `B` crate, `N` NPC (one per level, blocks a cell)
   pops out on the other portal, if that cell is empty; otherwise it just stands on the portal.
 - **Win**: Rick and Morty both stand on exit pads.
 
-## Levels: teach → test → twist (one episode each)
+## Levels: teach → test → twist, plus a bonus (one episode each)
 1. **Pilot (S01E01)**: teaches the portal across a pit, plus the riddle gate. Morty pushes one crate.
 2. **Anatomy Park (S01E03, microverse)**: tests sending a crate through a portal onto a plate across a pit.
 3. **Close Rick-counters (S01E10, Citadel of Ricks)**: twist. A plate must be held while the other
    character crosses, then portals bring the holder over.
+4. **Ricksy Business (S01E11), bonus:** combines both ideas. Two plates; one is held by a crate sent through a portal, the other by Morty.
 
 Every level is proved solvable by a BFS solver that uses the same rules code (`tools/check_levels.mjs`).
 It is also proved **unsolvable without portals** and **unsolvable without pushing**, so neither
@@ -58,12 +59,12 @@ first episode, or number of episodes. Distractors are drawn from other records w
 seeded RNG. A wrong answer gets a quip and you try again; a right one opens `?` gates.
 
 ## Game states (MECE)
-Title → (Episode card → Playing ⇄ Dialogue/Riddle → Level complete)×N → Demo complete → Title.
+Title → (Playing, opening with an episode banner ⇄ Riddle → Level complete)×N → End → Title.
 In Playing: Undo (U/Backspace), Restart (R), and Esc to return to the title.
 
 ## Explicitly cut from the prototype
-Art and audio assets (everything is drawn in code; no downloaded images), save games, more than
-3 levels, enemies or timing, portal momentum/flinging, menus beyond title.
+Licensed art and audio (sprites are original SVG fan art; sound is synthesized), save games beyond best scores, more than
+4 levels, enemies or timing, portal momentum/flinging, menus beyond title.
 
 ## Prototype → next steps (if the loop is fun)
 Portal momentum (flinging), Meeseeks helper (a third temporary character with one task),
