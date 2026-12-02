@@ -6,7 +6,7 @@ reach the exit. Worlds, NPCs and riddles come from the public
 
 Unofficial, non-commercial fan project, not affiliated with Adult Swim. Characters belong to their owners.
 
-**Play:** https://docs.simon-lund.com/portal-run/
+**Play:** https://portalrun.simon-lund.com/
 
 | Key | |
 |---|---|
