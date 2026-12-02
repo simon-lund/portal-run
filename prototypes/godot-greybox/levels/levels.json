@@ -1,0 +1,78 @@
+[
+ {
+  "id": "pilot",
+  "episode_id": 1,
+  "location_id": 69,
+  "npc_id": 35,
+  "riddle": "origin",
+  "palette": "garage",
+  "intro": "Mega Seeds, Morty. You carry, I portal.",
+  "hint": "Morty pushes the crate. Talk to the alien for the gate. Then Rick shoots across the pit.",
+  "map": [
+   "################",
+   "#....#....#~~~X#",
+   "#.R..B..N.?~~~.#",
+   "#.M..#....#~~~X#",
+   "################"
+  ],
+  "solution": "Mr Mr Mu Mr Mr Mu Rr Rr Rr Rr Rd Rr Rr Rr Ru Rl Rr Gr Bl Rl Ru Mr Mr Mr Md Md",
+  "tutorial": true
+ },
+ {
+  "id": "anatomy_park",
+  "episode_id": 3,
+  "location_id": 5,
+  "npc_id": 108,
+  "riddle": "species",
+  "palette": "anatomy",
+  "intro": "A theme park inside a guy. Don't touch the bile.",
+  "hint": "Shoot one portal onto the plate across the bile, put the other in the crate's path, and let Morty shove the crate in.",
+  "map": [
+   "##########",
+   "#R.B.~~~_#",
+   "#M...#####",
+   "#N#?######",
+   "###.D.XX##",
+   "##########"
+  ],
+  "solution": "Md Rr Rd Rr Rr Ru Gr Rd Bu Mu Mr Mr Rl Rd Rd Rr Rr Rr Rr Md Md Md Mr Mr Mr"
+ },
+ {
+  "id": "citadel",
+  "episode_id": 10,
+  "location_id": 3,
+  "npc_id": 118,
+  "riddle": "episode_count",
+  "palette": "citadel",
+  "intro": "The Citadel of Ricks. Trust no one, Morty.",
+  "hint": "Morty fills the pit and holds the plate; leave a portal next to him, walk Rick inside, and fire the other one at the far exit.",
+  "map": [
+   "#########",
+   "#XX?D.RN#",
+   "####..M##",
+   "####.B.~#",
+   "#######_#",
+   "#########"
+  ],
+  "solution": "Rr Ml Ml Md Mr Mr Mr Md Rd Gd Ru Rl Rl Rl Rl Bl Mu Ml"
+ },
+ {
+  "id": "ricksy_business",
+  "episode_id": 11,
+  "location_id": 20,
+  "npc_id": 47,
+  "riddle": "origin",
+  "palette": "garage",
+  "intro": "Party at your place, Morty. Two plates, one crate.",
+  "hint": "Portal the crate onto the island plate, park Morty on the other plate, and leave a portal beside him before Rick walks through the door.",
+  "map": [
+   "##########",
+   "#_~~~?R.N#",
+   "####..BM.#",
+   "####D###_#",
+   "##XX.#####",
+   "##########"
+  ],
+  "solution": "Mu Mr Md Rl Bl Gd Ml Mr Mr Md Rd Gr Rl Rd Rd Rl Bl Mu"
+ }
+]

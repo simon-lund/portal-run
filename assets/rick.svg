@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Rick: chibi fan-art sprite, front view, feet at y~60, portal gun on the right -->
+  <ellipse cx="32" cy="60" rx="13" ry="3" fill="#000" fill-opacity="0.28"/>
+  <g stroke="#1b1b1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- legs + shoes -->
+    <rect x="26" y="47" width="5" height="11" fill="#7a5638"/>
+    <rect x="33" y="47" width="5" height="11" fill="#7a5638"/>
+    <path d="M24.5 58.5 h7 v-2.5 h-7 z M32.5 58.5 h7 v-2.5 h-7 z" fill="#3a2c22"/>
+    <!-- lab coat -->
+    <path d="M22 29 L42 29 L45 51 L19 51 Z" fill="#f4f6f7"/>
+    <!-- shirt V -->
+    <path d="M28.5 29 L35.5 29 L32 41 Z" fill="#8cc7e6"/>
+    <path d="M32 29 L32 50" fill="none" stroke-width="1"/>
+    <!-- arms -->
+    <path d="M22 30 L18 44 L21.5 45 L24.5 34" fill="#f4f6f7"/>
+    <path d="M42 30 L46 41 L43 43 L40 34" fill="#f4f6f7"/>
+    <circle cx="19.6" cy="45.6" r="2" fill="#e8cdb1"/>
+    <!-- portal gun -->
+    <rect x="42" y="38.5" width="12" height="5.5" rx="1.5" fill="#c6ced4"/>
+    <rect x="44" y="43" width="3.5" height="4" fill="#9aa4ab"/>
+    <circle cx="44.6" cy="42.4" r="2" fill="#e8cdb1"/>
+  </g>
+  <circle cx="55" cy="41.2" r="3.6" fill="#6cff3c" fill-opacity="0.35"/>
+  <circle cx="55" cy="41.2" r="2" fill="#b9ff9e"/>
+  <g stroke="#1b1b1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- spiky hair behind head -->
+    <path d="M20 21 L14 15 L21.5 14.5 L18 7 L26 10.5 L27.5 2.5 L32.5 9 L37 2.5 L38.5 10.5 L46 7 L42.5 14.5 L50 15 L44 21 L44 24 L20 24 Z" fill="#b8dbea"/>
+    <!-- head -->
+    <path d="M23 14 Q32 9 41 14 L41.5 23 Q41 30 32 31 Q23 30 22.5 23 Z" fill="#ebd2b8"/>
+  </g>
+  <!-- unibrow -->
+  <path d="M25 17.2 Q28.5 15.4 32 17 Q35.5 15.4 39 17.2" fill="none" stroke="#8fb3c4" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- eyes -->
+  <circle cx="28.3" cy="20.6" r="2.7" fill="#fff" stroke="#1b1b1f" stroke-width="1"/>
+  <circle cx="35.7" cy="20.6" r="2.7" fill="#fff" stroke="#1b1b1f" stroke-width="1"/>
+  <circle cx="28.6" cy="21" r="0.9" fill="#1b1b1f"/>
+  <circle cx="35.4" cy="21" r="0.9" fill="#1b1b1f"/>
+  <!-- tired lids -->
+  <path d="M25.6 19.6 Q28.3 18.6 31 19.6 M33 19.6 Q35.7 18.6 38.4 19.6" fill="none" stroke="#1b1b1f" stroke-width="1"/>
+  <!-- nose + mouth -->
+  <path d="M32 21.5 L31 25 L32.5 25" fill="none" stroke="#1b1b1f" stroke-width="0.9" stroke-linecap="round"/>
+  <path d="M28.5 27.3 Q32 26.2 35.5 27.6" fill="none" stroke="#1b1b1f" stroke-width="1.1" stroke-linecap="round"/>
+</svg>

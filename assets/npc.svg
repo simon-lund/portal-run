@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Generic friendly alien blob, light grey so it can be tinted per species; eyes stay readable -->
+  <ellipse cx="32" cy="60" rx="17" ry="2.6" fill="#000000" fill-opacity="0.22"/>
+  <!-- antennae -->
+  <path d="M26.5 22 L22 11.5 M37.5 22 L42 11.5" fill="none" stroke="#1b1b1f" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="21.6" cy="10.6" r="3.2" fill="#e2e2e2" stroke="#1b1b1f" stroke-width="2.4"/>
+  <circle cx="42.4" cy="10.6" r="3.2" fill="#e2e2e2" stroke="#1b1b1f" stroke-width="2.4"/>
+  <!-- feet and stubby arms (behind the body) -->
+  <ellipse cx="24.5" cy="58.4" rx="5.4" ry="2.8" fill="#bdbdbd" stroke="#1b1b1f" stroke-width="2.6"/>
+  <ellipse cx="39.5" cy="58.4" rx="5.4" ry="2.8" fill="#bdbdbd" stroke="#1b1b1f" stroke-width="2.6"/>
+  <path d="M17 39.5 C12 40 9.6 43.6 11 46.6 C12.4 49 15.6 47.6 17.4 45.6 Z" fill="#d4d4d4" stroke="#1b1b1f" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M47 39.5 C52 40 54.4 43.6 53 46.6 C51.6 49 48.4 47.6 46.6 45.6 Z" fill="#c4c4c4" stroke="#1b1b1f" stroke-width="2.6" stroke-linejoin="round"/>
+  <!-- body -->
+  <path d="M15 51.5 C13 36 20 19.5 32 19.5 C44 19.5 51 36 49 51.5 C48.6 56 45 58 40 58 L24 58 C19 58 15.4 56 15 51.5 Z" fill="#d4d4d4" stroke="#1b1b1f" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M42.6 25 C47.4 32 49 42 47.4 51.2 C46.8 54.6 44.4 56.4 40.4 56.5 C43.8 54.6 45.2 52 45.6 48.6 C46.4 40.6 45.4 32 42.6 25 Z" fill="#a9a9a9"/>
+  <ellipse cx="23.6" cy="27" rx="3.4" ry="2" fill="#f4f4f4" transform="rotate(-35 23.6 27)"/>
+  <!-- eyes: pure white with a dark ring, dark pupils -->
+  <ellipse cx="26" cy="34.5" rx="5.4" ry="6.2" fill="#ffffff" stroke="#1b1b1f" stroke-width="2.2"/>
+  <ellipse cx="38" cy="34.5" rx="5.4" ry="6.2" fill="#ffffff" stroke="#1b1b1f" stroke-width="2.2"/>
+  <circle cx="27" cy="35.6" r="2.8" fill="#1b1b1f"/>
+  <circle cx="39" cy="35.6" r="2.8" fill="#1b1b1f"/>
+  <circle cx="26" cy="34.4" r="1.1" fill="#ffffff"/>
+  <circle cx="38" cy="34.4" r="1.1" fill="#ffffff"/>
+  <!-- smile -->
+  <path d="M27.4 45.2 Q32 49.4 36.6 45.2" fill="none" stroke="#1b1b1f" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

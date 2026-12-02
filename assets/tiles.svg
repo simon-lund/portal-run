@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="832" height="64" viewBox="0 0 832 64">
+  <!-- Portal Run tileset: 13 tiles of 64x64 in one row. Neutral greys; the game tints per world. -->
+  <defs>
+    <radialGradient id="pitHaze" cx="0.5" cy="0.62" r="0.6">
+      <stop offset="0" stop-color="#14463c" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#14463c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pitWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c2e33"/>
+      <stop offset="1" stop-color="#0b0d10"/>
+    </linearGradient>
+    <linearGradient id="pitWall2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c2e33"/>
+      <stop offset="1" stop-color="#0b0d10"/>
+    </linearGradient>
+    <radialGradient id="heldGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0.45" stop-color="#97ce4c" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#97ce4c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gateField" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b98bff"/>
+      <stop offset="1" stop-color="#6b2fd1"/>
+    </linearGradient>
+    <radialGradient id="exitGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0.6" stop-color="#97ce4c" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#97ce4c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- 0 floor_a -->
+  <g transform="translate(0,0)">
+    <rect width="64" height="64" fill="#393b41"/>
+    <rect x="1" y="1" width="62" height="62" rx="3" fill="#4a4c52"/>
+    <rect x="3" y="2" width="58" height="1.5" fill="#56585f"/>
+    <rect x="3" y="60.5" width="58" height="1.5" fill="#414349"/>
+    <circle cx="6.5" cy="6.5" r="1.6" fill="#5f6269"/>
+    <circle cx="57.5" cy="6.5" r="1.6" fill="#5f6269"/>
+    <circle cx="6.5" cy="57.5" r="1.6" fill="#5f6269"/>
+    <circle cx="57.5" cy="57.5" r="1.6" fill="#5f6269"/>
+    <path d="M14 41 L21 38 M41 19 L46 21" stroke="#43454b" stroke-width="1.3" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- 1 floor_b -->
+  <g transform="translate(64,0)">
+    <rect width="64" height="64" fill="#393b41"/>
+    <rect x="1" y="1" width="62" height="62" rx="3" fill="#434549"/>
+    <rect x="3" y="2" width="58" height="1.5" fill="#4f5157"/>
+    <rect x="3" y="60.5" width="58" height="1.5" fill="#3c3e43"/>
+    <path d="M32 9 V55 M9 32 H55" stroke="#3c3e43" stroke-width="1.5" fill="none"/>
+    <path d="M33.5 9 V31 M33.5 33.5 V55 M9 33.5 H31 M34.5 33.5 H55" stroke="#4a4c51" stroke-width="0.8" fill="none"/>
+    <circle cx="6.5" cy="6.5" r="1.6" fill="#575a60"/>
+    <circle cx="57.5" cy="6.5" r="1.6" fill="#575a60"/>
+    <circle cx="6.5" cy="57.5" r="1.6" fill="#575a60"/>
+    <circle cx="57.5" cy="57.5" r="1.6" fill="#575a60"/>
+  </g>
+
+  <!-- 2 wall: lighter top face, dark seam, darker front face -->
+  <g transform="translate(128,0)">
+    <rect width="64" height="64" fill="#5c5f66"/>
+    <rect width="64" height="17" fill="#8c8f97"/>
+    <rect width="64" height="2" fill="#a2a5ac"/>
+    <rect x="4" y="4.5" width="56" height="9" rx="1.5" fill="#868991"/>
+    <rect x="4" y="4.5" width="56" height="1.2" fill="#7b7e86"/>
+    <rect y="17" width="64" height="3" fill="#1b1b1f"/>
+    <rect y="20" width="64" height="1.5" fill="#6c6f76"/>
+    <rect y="34" width="64" height="2" fill="#4a4d53"/>
+    <rect y="36" width="64" height="1" fill="#676a71"/>
+    <rect y="49" width="64" height="2" fill="#4a4d53"/>
+    <rect y="51" width="64" height="1" fill="#676a71"/>
+    <rect x="20" y="21.5" width="2" height="12.5" fill="#4a4d53"/>
+    <rect x="44" y="21.5" width="2" height="12.5" fill="#4a4d53"/>
+    <rect x="31" y="37" width="2" height="12" fill="#4a4d53"/>
+    <rect x="8" y="52" width="2" height="7" fill="#4a4d53"/>
+    <rect x="54" y="52" width="2" height="7" fill="#4a4d53"/>
+    <circle cx="10" cy="27.5" r="1.4" fill="#787b82"/>
+    <circle cx="54" cy="27.5" r="1.4" fill="#787b82"/>
+    <rect y="59" width="64" height="5" fill="#3b3d43"/>
+    <rect y="59" width="64" height="1" fill="#2d2f34"/>
+  </g>
+
+  <!-- 3 pit: bottomless void with faint teal stars and a rim -->
+  <g transform="translate(192,0)">
+    <rect width="64" height="64" fill="#08090c"/>
+    <rect width="64" height="64" fill="url(#pitHaze)"/>
+    <rect width="64" height="9" fill="url(#pitWall)"/>
+    <rect width="64" height="2" fill="#3d4046"/>
+    <rect width="1.5" height="64" fill="#1d1f23"/>
+    <rect x="62.5" width="1.5" height="64" fill="#1d1f23"/>
+    <circle cx="12" cy="21" r="1.2" fill="#63e6be" fill-opacity="0.8"/>
+    <circle cx="47" cy="16" r="0.9" fill="#4fc9d9" fill-opacity="0.65"/>
+    <circle cx="27" cy="34" r="1.4" fill="#7cf0c8" fill-opacity="0.55"/>
+    <circle cx="54" cy="42" r="1" fill="#63e6be" fill-opacity="0.7"/>
+    <circle cx="17" cy="51" r="0.8" fill="#4fc9d9" fill-opacity="0.6"/>
+    <circle cx="39" cy="55" r="1.1" fill="#63e6be" fill-opacity="0.45"/>
+    <circle cx="7" cy="38" r="0.7" fill="#7cf0c8" fill-opacity="0.5"/>
+    <circle cx="34" cy="18" r="0.6" fill="#4fc9d9" fill-opacity="0.55"/>
+    <circle cx="57" cy="56" r="0.6" fill="#7cf0c8" fill-opacity="0.5"/>
+    <path d="M44 26 L45 29.2 L48.2 30.2 L45 31.2 L44 34.4 L43 31.2 L39.8 30.2 L43 29.2 Z" fill="#8ff5d2" fill-opacity="0.75"/>
+    <path d="M21 42.5 L21.6 44.4 L23.5 45 L21.6 45.6 L21 47.5 L20.4 45.6 L18.5 45 L20.4 44.4 Z" fill="#6fe3d6" fill-opacity="0.6"/>
+  </g>
+
+  <!-- 4 pit_filled: crate top jammed flush into the pit -->
+  <g transform="translate(256,0)">
+    <rect width="64" height="64" fill="#08090c"/>
+    <rect width="64" height="9" fill="url(#pitWall2)"/>
+    <rect width="64" height="2" fill="#3d4046"/>
+    <rect x="3.5" y="5.5" width="57" height="55" rx="2" fill="#6b553c" stroke="#1b1b1f" stroke-width="2.5"/>
+    <rect x="9" y="11" width="46" height="44" fill="#85694b"/>
+    <rect x="9" y="11" width="46" height="1.5" fill="#97795a"/>
+    <rect x="9" y="21.5" width="46" height="2" fill="#5a4630"/>
+    <rect x="9" y="32.5" width="46" height="2" fill="#5a4630"/>
+    <rect x="9" y="43.5" width="46" height="2" fill="#5a4630"/>
+    <path d="M9 11 H55 V55 H9 Z" fill="none" stroke="#4e3d2a" stroke-width="1.5"/>
+    <path d="M20 16 L27 16 M36 27.5 L45 27.5 M15 39 L23 39 M38 50 L47 50" stroke="#76603f" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+    <circle cx="7" cy="9" r="1.3" fill="#3b2e20"/>
+    <circle cx="57" cy="9" r="1.3" fill="#3b2e20"/>
+    <circle cx="7" cy="57" r="1.3" fill="#3b2e20"/>
+    <circle cx="57" cy="57" r="1.3" fill="#3b2e20"/>
+    <rect x="5" y="56.5" width="54" height="2.5" fill="#55432f"/>
+  </g>
+
+  <!-- 5 plate: raised grey metal pressure plate -->
+  <g transform="translate(320,0)">
+    <rect width="64" height="64" fill="#393b41"/>
+    <rect x="1" y="1" width="62" height="62" rx="3" fill="#4a4c52"/>
+    <rect x="3" y="2" width="58" height="1.5" fill="#56585f"/>
+    <rect x="3" y="60.5" width="58" height="1.5" fill="#414349"/>
+    <circle cx="6.5" cy="6.5" r="1.6" fill="#5f6269"/>
+    <circle cx="57.5" cy="6.5" r="1.6" fill="#5f6269"/>
+    <circle cx="6.5" cy="57.5" r="1.6" fill="#5f6269"/>
+    <circle cx="57.5" cy="57.5" r="1.6" fill="#5f6269"/>
+    <rect x="10" y="14" width="44" height="42" rx="5" fill="#2e3035"/>
+    <rect x="12" y="11" width="40" height="41" rx="4" fill="#5e6168" stroke="#1b1b1f" stroke-width="2.5"/>
+    <rect x="13.2" y="12.2" width="37.6" height="33" rx="3" fill="#8b8f97"/>
+    <rect x="15" y="13.5" width="34" height="1.5" fill="#a5a9b0"/>
+    <rect x="13.2" y="45" width="37.6" height="1.5" fill="#1b1b1f"/>
+    <circle cx="32" cy="29" r="9" fill="none" stroke="#6f737a" stroke-width="2"/>
+    <circle cx="32" cy="29" r="3" fill="#6f737a"/>
+  </g>
+
+  <!-- 6 plate_held: pressed flush, glowing lime -->
+  <g transform="translate(384,0)">
+    <rect width="64" height="64" fill="#393b41"/>
+    <rect x="1" y="1" width="62" height="62" rx="3" fill="#4a4c52"/>
+    <rect x="3" y="2" width="58" height="1.5" fill="#56585f"/>
+    <rect x="3" y="60.5" width="58" height="1.5" fill="#414349"/>
+    <circle cx="6.5" cy="6.5" r="1.6" fill="#5f6269"/>
+    <circle cx="57.5" cy="6.5" r="1.6" fill="#5f6269"/>
+    <circle cx="6.5" cy="57.5" r="1.6" fill="#5f6269"/>
+    <circle cx="57.5" cy="57.5" r="1.6" fill="#5f6269"/>
+    <rect x="2" y="2" width="60" height="60" fill="url(#heldGlow)"/>
+    <rect x="12" y="13" width="40" height="40" rx="4" fill="#97ce4c" stroke="#1b1b1f" stroke-width="2.5"/>
+    <rect x="13.2" y="14.2" width="37.6" height="3.5" fill="#5f8f2a"/>
+    <rect x="16" y="20" width="32" height="29" rx="2.5" fill="#b4e37a"/>
+    <circle cx="32" cy="34" r="9" fill="none" stroke="#e8fbc9" stroke-width="2.2"/>
+    <circle cx="32" cy="34" r="3.2" fill="#f4ffe2"/>
+  </g>
+
+  <!-- 7 door_closed: heavy slab with hazard bar -->
+  <g transform="translate(448,0)">
+    <rect width="64" height="64" fill="#393b41"/>
+    <rect x="1" y="1" width="62" height="62" rx="3" fill="#4a4c52"/>
+    <rect x="3.5" y="3.5" width="57" height="57" rx="3" fill="#61646b" stroke="#1b1b1f" stroke-width="3"/>
+    <rect x="5" y="5" width="54" height="15" rx="1.5" fill="#9c9fa7"/>
+    <rect x="5" y="5" width="54" height="1.5" fill="#b3b6bd"/>
+    <path d="M14 12.5 H22 M28 12.5 H36 M42 12.5 H50" stroke="#7c7f87" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+    <rect x="5" y="20" width="54" height="2.5" fill="#1b1b1f"/>
+    <rect x="5" y="22.5" width="54" height="1.2" fill="#74777e"/>
+    <rect x="6" y="28" width="52" height="14" fill="#f2c230"/>
+    <path d="M12 28 L19 28 L6 41 L6 34 Z" fill="#1b1b1f"/>
+    <path d="M26 28 L33 28 L19 42 L12 42 Z" fill="#1b1b1f"/>
+    <path d="M40 28 L47 28 L33 42 L26 42 Z" fill="#1b1b1f"/>
+    <path d="M54 28 L58 28 L58 31 L47 42 L40 42 Z" fill="#1b1b1f"/>
+    <path d="M58 38 L58 42 L54 42 Z" fill="#1b1b1f"/>
+    <rect x="6" y="28" width="52" height="14" fill="none" stroke="#1b1b1f" stroke-width="1.5"/>
+    <rect x="31" y="44" width="2" height="15" fill="#46494f"/>
+    <rect x="5" y="44" width="54" height="1.2" fill="#46494f"/>
+    <circle cx="11" cy="51" r="1.4" fill="#7e8188"/>
+    <circle cx="53" cy="51" r="1.4" fill="#7e8188"/>
+    <rect x="5" y="55.5" width="54" height="3.5" fill="#4b4e55"/>
+  </g>
+
+  <!-- 8 door_open: retracted door, floor with a frame -->
+  <g transform="translate(512,0)">
+    <rect width="64" height="64" fill="#393b41"/>
+    <rect x="1" y="1" width="62" height="62" rx="3" fill="#4a4c52"/>
+    <rect x="3" y="2" width="58" height="1.5" fill="#56585f"/>
+    <rect x="3" y="60.5" width="58" height="1.5" fill="#414349"/>
+    <rect x="5" y="5" width="54" height="54" rx="3" fill="none" stroke="#2a2c31" stroke-width="2.5"/>
+    <rect x="7.2" y="7.2" width="49.6" height="49.6" rx="2" fill="none" stroke="#585b61" stroke-width="1"/>
+    <rect x="10" y="30" width="44" height="4" rx="1" fill="#2a2c31"/>
+    <rect x="10" y="34" width="44" height="1" fill="#5a5d63"/>
+    <path d="M5 13 V5 H13" fill="none" stroke="#f2c230" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M51 5 H59 V13" fill="none" stroke="#f2c230" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M5 51 V59 H13" fill="none" stroke="#f2c230" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M51 59 H59 V51" fill="none" stroke="#f2c230" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+
+  <!-- 9 gate_closed: purple energy barrier with a "?" glyph -->
+  <g transform="translate(576,0)">
+    <rect width="64" height="64" fill="#393b41"/>
+    <rect x="1" y="1" width="62" height="62" rx="3" fill="#4a4c52"/>
+    <rect x="3" y="2" width="58" height="1.5" fill="#56585f"/>
+    <rect x="3" y="60.5" width="58" height="1.5" fill="#414349"/>
+    <rect x="10" y="7" width="44" height="50" fill="url(#gateField)" fill-opacity="0.9"/>
+    <rect x="10" y="13" width="44" height="1.5" fill="#e3ccff" fill-opacity="0.45"/>
+    <rect x="10" y="22" width="44" height="1.5" fill="#e3ccff" fill-opacity="0.35"/>
+    <rect x="10" y="40" width="44" height="1.5" fill="#e3ccff" fill-opacity="0.3"/>
+    <rect x="10" y="49" width="44" height="1.5" fill="#e3ccff" fill-opacity="0.25"/>
+    <rect x="10" y="7" width="44" height="50" fill="none" stroke="#d7b9ff" stroke-width="1.5" stroke-opacity="0.9"/>
+    <rect x="3.5" y="5.5" width="8" height="53" rx="2" fill="#6c6f77" stroke="#1b1b1f" stroke-width="2.5"/>
+    <rect x="5" y="7" width="5" height="3" fill="#9a9da5"/>
+    <rect x="6" y="14" width="3" height="36" rx="1.5" fill="#c79cff"/>
+    <rect x="52.5" y="5.5" width="8" height="53" rx="2" fill="#6c6f77" stroke="#1b1b1f" stroke-width="2.5"/>
+    <rect x="54" y="7" width="5" height="3" fill="#9a9da5"/>
+    <rect x="55" y="14" width="3" height="36" rx="1.5" fill="#c79cff"/>
+    <path d="M24.5 23.5 C24.5 17.5 28 14 32.5 14 C37.5 14 40.5 17.5 40.5 21.8 C40.5 26 37.6 27.8 35 29.6 C33 31 32 32.6 32 35.2 V37.5" fill="none" stroke="#1b1b1f" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="32" cy="46" r="6.2" fill="#1b1b1f"/>
+    <path d="M24.5 23.5 C24.5 17.5 28 14 32.5 14 C37.5 14 40.5 17.5 40.5 21.8 C40.5 26 37.6 27.8 35 29.6 C33 31 32 32.6 32 35.2 V37.5" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="32" cy="46" r="3.4" fill="#ffffff"/>
+  </g>
+
+  <!-- 10 gate_open: dim emitters, faint purple frame on the floor -->
+  <g transform="translate(640,0)">
+    <rect width="64" height="64" fill="#393b41"/>
+    <rect x="1" y="1" width="62" height="62" rx="3" fill="#4a4c52"/>
+    <rect x="3" y="2" width="58" height="1.5" fill="#56585f"/>
+    <rect x="3" y="60.5" width="58" height="1.5" fill="#414349"/>
+    <rect x="10" y="7" width="44" height="50" fill="#8a4fd8" fill-opacity="0.1" stroke="#b07cff" stroke-width="2" stroke-opacity="0.55" stroke-dasharray="6 4"/>
+    <rect x="3.5" y="5.5" width="8" height="53" rx="2" fill="#5d6068" stroke="#1b1b1f" stroke-width="2.5"/>
+    <rect x="5" y="7" width="5" height="3" fill="#878a92"/>
+    <rect x="6" y="14" width="3" height="36" rx="1.5" fill="#6a4f8e"/>
+    <rect x="52.5" y="5.5" width="8" height="53" rx="2" fill="#5d6068" stroke="#1b1b1f" stroke-width="2.5"/>
+    <rect x="54" y="7" width="5" height="3" fill="#878a92"/>
+    <rect x="55" y="14" width="3" height="36" rx="1.5" fill="#6a4f8e"/>
+  </g>
+
+  <!-- 11 exit: glowing lime landing pad with concentric rings -->
+  <g transform="translate(704,0)">
+    <rect width="64" height="64" fill="#393b41"/>
+    <rect x="1" y="1" width="62" height="62" rx="3" fill="#4a4c52"/>
+    <rect x="3" y="2" width="58" height="1.5" fill="#56585f"/>
+    <rect x="3" y="60.5" width="58" height="1.5" fill="#414349"/>
+    <circle cx="6.5" cy="6.5" r="1.6" fill="#5f6269"/>
+    <circle cx="57.5" cy="6.5" r="1.6" fill="#5f6269"/>
+    <circle cx="6.5" cy="57.5" r="1.6" fill="#5f6269"/>
+    <circle cx="57.5" cy="57.5" r="1.6" fill="#5f6269"/>
+    <circle cx="32" cy="32" r="31" fill="url(#exitGlow)"/>
+    <circle cx="32" cy="32" r="24" fill="#2f3532" stroke="#1b1b1f" stroke-width="3"/>
+    <circle cx="32" cy="32" r="19" fill="none" stroke="#97ce4c" stroke-width="3.5"/>
+    <circle cx="32" cy="32" r="12" fill="none" stroke="#97ce4c" stroke-width="3"/>
+    <circle cx="32" cy="32" r="6" fill="#d6f5a6"/>
+    <path d="M18.5 24 A15.5 15.5 0 0 1 26 16.5" fill="none" stroke="#e4fbc4" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+
+  <!-- 12 floor_accent: floor with a small vent grate -->
+  <g transform="translate(768,0)">
+    <rect width="64" height="64" fill="#393b41"/>
+    <rect x="1" y="1" width="62" height="62" rx="3" fill="#4a4c52"/>
+    <rect x="3" y="2" width="58" height="1.5" fill="#56585f"/>
+    <rect x="3" y="60.5" width="58" height="1.5" fill="#414349"/>
+    <circle cx="6.5" cy="6.5" r="1.6" fill="#5f6269"/>
+    <circle cx="57.5" cy="6.5" r="1.6" fill="#5f6269"/>
+    <circle cx="6.5" cy="57.5" r="1.6" fill="#5f6269"/>
+    <circle cx="57.5" cy="57.5" r="1.6" fill="#5f6269"/>
+    <rect x="17" y="21" width="30" height="22" rx="2.5" fill="#26282c" stroke="#1b1b1f" stroke-width="2"/>
+    <rect x="20" y="25" width="24" height="2.2" rx="1" fill="#5f6269"/>
+    <rect x="20" y="30" width="24" height="2.2" rx="1" fill="#5f6269"/>
+    <rect x="20" y="35" width="24" height="2.2" rx="1" fill="#5f6269"/>
+    <rect x="20" y="27.2" width="24" height="1" fill="#16171a"/>
+    <rect x="20" y="32.2" width="24" height="1" fill="#16171a"/>
+    <rect x="20" y="37.2" width="24" height="1" fill="#16171a"/>
+    <circle cx="19.8" cy="40.5" r="0.9" fill="#6b6e75"/>
+    <circle cx="44.2" cy="40.5" r="0.9" fill="#6b6e75"/>
+    <rect x="17" y="43.5" width="30" height="1.2" fill="#585b61"/>
+  </g>
+</svg>

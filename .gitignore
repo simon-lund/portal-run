@@ -1,0 +1,7 @@
+.godot/
+*.import
+!prototypes/**/*.import.keep
+node_modules/
+.claude/settings.local.json
+recordings/
+.claude/
